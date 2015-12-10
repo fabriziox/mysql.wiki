@@ -3,26 +3,36 @@
  * CREATE
  * ALTER
  * DROP
-3. Dados
+3. Tipos de consultas
  * [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
  * INSERT
  * UPDATE
  * DELETE
-4. Restrições
+ * INTERSECT
+ * LIMIT
+ * UNION
+ * UNION ALL
+4. Condições ou Restrições
+ * AND
  * BETWEEN
  * EXISTS
  * IN
  * IS NOT NULL
  * IS NULL
  * LIKE
- * LIMIT
-5. Diversos
+ * NOT
+ * OR
+ * WHERE
+5. Cláusulas
  * DISTINCT
  * GROUP BY
  * HAVING
  * ORDER BY
 6. Junção de tabelas
- * INTERSECT
  * JOIN
- * UNION
- * UNION ALL
+7. Funções
+ * AVG
+ * COUNT
+ * MAX
+ * MIN
+ * SUM
