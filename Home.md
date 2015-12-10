@@ -1,5 +1,11 @@
 # Bem-vindo ao MySQL Wiki
 
-Todo o material utilizado em sala relacionado ao MySQL será disponibilizado aqui no GitHub. Faça bom proveito do material cadastrado como também expor suas dúvidas acerca dos temas abordados.
+### Bem-vindo à todos!
 
-Confira na barra lateral os as dicas e aplicações práticas das funcionalidades do MySQL
+Tudo o que for explicado em sala sobre o MySQL, terá uma descrição com exemplos aqui no GitHub para ajudá-lo em consultas rápidas.
+
+Fique a vontade para discutir, sugerir melhorias e correções.
+
+Qualuer pessoa poderá entrar em contato para discutir sobre o conteúdo portanto, faça bom proveito!
+
+Fabrizio R. :godmode:
