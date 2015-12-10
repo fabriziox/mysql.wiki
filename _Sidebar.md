@@ -1,4 +1,4 @@
-1. [Home](https://github.com/fabriziox/mysql/wiki)
+1. [Página inicial](https://github.com/fabriziox/mysql/wiki)
 2. Tabelas
  * CREATE
  * ALTER
