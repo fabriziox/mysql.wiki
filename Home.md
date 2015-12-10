@@ -6,6 +6,6 @@ Tudo o que for explicado em sala sobre MySQL, terá uma descrição com exemplos
 
 Fique a vontade para discutir, sugerir melhorias e correções.
 
-Qualuer pessoa poderá entrar em contato para discutir sobre o conteúdo portanto faça bom proveito!
+Todo material tem finalidade didática e introdutória acerca do assunto e qualquer pessoa poderá participar!
 
 Fabrizio R. :godmode:
