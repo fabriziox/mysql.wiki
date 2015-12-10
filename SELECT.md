@@ -100,4 +100,4 @@ WHERE salario > 1259.66;
 
 A única modificação feita foi o operador relacional que antes era >= (maior ou igual a) para > (maior que). Repare que a consulta retornou menos dados ainda pois neste caso foi solicitado para retornar apenas os registros cujo o salario seja **maior** que 1259.66. nessa situação nem o registro que possui o campo "salario" igual a 1259.66 sera retornado na consulta justamente por ele **não ser maior que 1259.66**.
 
-Esse é um erro muito comum por falta de observação dos operadores relacionais! Então o sinal > (**maior e apenas valores maiores que o comparado**) não é a mesma coisa que >= (**maior ou igual que considera tanto valores superiores ao comparado como um valor igual ao comparado ao mesmo tempo**).
+Esse é um erro muito comum por falta de observação nos operadores relacionais! Então o sinal > (**maior e apenas valores maiores que o comparado**) não é a mesma coisa que >= (**maior ou igual que considera tanto valores superiores ao comparado como um valor igual ao comparado ao mesmo tempo**).
