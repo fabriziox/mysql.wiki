@@ -52,12 +52,12 @@ Antes de tudo, gostaria de mencionar que o comando **WHERE** deve ser escrito ap
 |:-------:|:------------------|
 |= |Igual a|
 |<>|Diferente de|
-|> |Maior que       |
-|< |Menor que        |
+|> |Maior que|
+|< |Menor que|
 |>=|Maior ou igual a|
 |<=|Menor ou igual a|
 
-Ao mesmo tempo é possível adicionar várias condições em uma consulta utilizando os operadores lógicos **AND** e **OR** do MySQL.
+Ao mesmo tempo é possível adicionar várias condições em uma consulta utilizando os operadores lógicos **NOT**, **AND** e **OR** do MySQL.
 Dessa forma podemos criar uma única consulta com mais de uma restrição nos possibilitando ainda mais refino dos dados retornados!
 
 **Consulta:**
@@ -101,3 +101,49 @@ WHERE salario > 1259.66;
 A única modificação feita foi o operador relacional que antes era >= (maior ou igual a) para > (maior que). Repare que a consulta retornou menos dados ainda pois neste caso foi solicitado para retornar apenas os registros cujo o salario seja **maior** que 1259.66. nessa situação nem o registro que possui o campo "salario" igual a 1259.66 sera retornado na consulta justamente por ele **não ser maior que 1259.66**.
 
 Esse é um erro muito comum por falta de observação nos operadores relacionais! Então o sinal > (**maior e apenas valores maiores que o comparado**) não é a mesma coisa que >= (**maior ou igual que considera tanto valores superiores ao comparado como um valor igual ao comparado ao mesmo tempo**).
+
+**Consultas com mais de uma restrição**
+
+Como mencionado anteriormente, é possível utilizar mais de uma restrição na consulta SQL com os operadores lógicos **NOT**, **AND** e **OR**. No momento apresentarei exemplos utilizando apenas os operadores **AND** e **OR**, o operador **NOT** normalmente vem acompanhado de outros comandos do MySQL como **IN** ou **BETWEEN** que serão demosntrados em outras páginas.
+
+**Consulta:**
+
+```sql
+SELECT codigo, nome, data_nascimanto, salario
+FROM cadastro_pessoas
+WHERE salario < 2000
+AND data_nascimento > '1995-01-01';
+```
+
+**Resultado:**
+
+|codigo  |nome               |data_nascimento|salario   |
+|:------:|:------------------|:-------------:|:--------:|
+| 4      |Zé Colmeia         |2000-04-05     |1259.66   |
+
+Com o operador **AND**, apenas os registros que contemplam ao mesmo tempo as duas condições da consulta serão retornados. Então observe que o registro retornado atende as duas condições que são possuir um valor menor que 2000 no campo "salario" e possuir uma data maior que '1995-01-01' para o campo "data_nascimento". Caso outros registro atendam pancialmente essas restrições, serão ignorados! Nesse caso os registros deverão atender integralmente todas as restrições com o operador **AND** e não existe limite para a quantidade de restrições numa mesma consulta, deve-se apenas observar se a lógica da sua consulta é o que você precisa ou se ela não é restritiva demais.
+
+Quando se trata de restrições em uma consulta, é importante salientar que o operador **WHERE** sempre deve ser o primeiro a ser colocado e os demais operadores lógicos poderão ser inseridos somente após este.
+
+**Consulta:**
+
+```sql
+SELECT codigo, nome, data_nascimanto, salario
+FROM cadastro_pessoas
+WHERE salario < 2000
+OR data_nascimento > '1995-01-01';
+```
+
+**Resultado:**
+
+|codigo  |nome               |data_nascimento|salario   |
+|:------:|:------------------|:-------------:|:--------:|
+| 1      |Pedrinho           |1991-12-25     |1234.56   |
+| 2      |Joãozinho 30       |1999-06-13     |4563.84   |
+| 4      |Zé Colmeia         |2000-04-05     |1259.66   |
+
+Agora utilizando o operador lógico **OR**, perceba que a quantidade de dados retornados aumentou! Isso se deve ao fato desse operador ser mais flexível que o **AND**, pois ele retornará todos os registros que pelo menos atenda uma das restrições.
+
+Observe que assim como no exemplo anterior com o operador AND, o registro cujo o campo "codigo" é igual a 4, contempla tanto a restrição do campo "salario" ser menor que 2000 como o campo "data_nascimento" ser maior que '1995-01-01'. Mas outros dois registros também foram retornados e estes não contemplam integralmente as restrições mas apenas parte delas. Quando mencionei a pouco sobre a flexibilidade deste operador quis dizer que mesmo o registro atendendo apenas uma das restrições, é o suficiente para trazê-lo no resultado da consulta.
+
+Então o registro cujo o campo "codigo" é igual a 2, não contemplou a restrição do campo "salario" ser menor que 2000 mas atendeu a restrição do campo "data_nascimento" ser maior que '1995-01-01'. Isso é suficiente para trazê-lo no resultado. De forma semelhante ocorreu com o registro cujo o campo "codigo" é igual a 1.
