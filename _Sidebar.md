@@ -1,14 +1,6 @@
-*[Home](https://github.com/fabriziox/mysql/wiki)
-*Tabelas
-⋅⋅* xxxxxxxxx
-⋅⋅* xxxxxxxxx
-*Dados
-⋅⋅* [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
-
-
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
-4. And another item.
+1. [Home](https://github.com/fabriziox/mysql/wiki)
+2. Tabelas
+ * xxxxxxxxx
+ * xxxxxxxxx
+3. Dados
+ * [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
