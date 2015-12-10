@@ -2,7 +2,7 @@
 
 Este é o comando mais utilizado no banco de dados, pois ele possibilita o resgate dos dados anteriormente inseridos em alguma tabela do banco.
 
-### Sintaxe
+**Consulta:**
 
 ```sql
 SELECT campo1, campo2, campoN
@@ -10,8 +10,7 @@ FROM tabelas
 WHERE condições;
 ```
 
-### Considere a tabela abaixo:
-
+**Considere a tabela abaixo:**
 
 > TABELA: **cadastro_pessoas**
 
@@ -24,6 +23,8 @@ WHERE condições;
 | 5      |Cinderela          |1977-06-06     |12341.55  |
 
 Para realizar seleção de dados da tabela acima, precisamos definir quais campos gostaríamos consultar pois devemos informar ao banco quais campos e de quais tabelas esses dados deverão ser consultados.
+
+**Consulta:**
 
 ```sql
 SELECT salario, nome
@@ -43,7 +44,7 @@ FROM cadastro_pessoas;
 
 Perceba que todos os registros da tabela foram retornados, pois não foi utilizado o comando **WHERE** para restrição de registros e também, os dados apresentados estão na mesma ordem solicitada pelo comando sql executado.
 
-* **SELECT com restrição WHERE**
+### SELECT com restrição WHERE
 
 O comando **WHERE** pode ser utilizado junto do comando **SELECT** possibilitando o refinamento dos dados retornados.
 Antes de tudo, gostaria de mencionar que o comando **WHERE** deve ser escrito após as menções sobre as tabelas desejadas (após o comando **FROM**). E também que o comando **WHERE** aceita operadores relacionais para comparar e filtrar os dados.
@@ -102,7 +103,7 @@ A única modificação feita foi o operador relacional que antes era >= (maior o
 
 Esse é um erro muito comum por falta de observação nos operadores relacionais! Então o sinal > (**maior e apenas valores maiores que o comparado**) não é a mesma coisa que >= (**maior ou igual que considera tanto valores superiores ao comparado como um valor igual ao comparado ao mesmo tempo**).
 
-**Consultas com mais de uma restrição**
+### Consultas com mais de uma restrição
 
 Como mencionado anteriormente, é possível utilizar mais de uma restrição na consulta SQL com os operadores lógicos **NOT**, **AND** e **OR**. No momento apresentarei exemplos utilizando apenas os operadores **AND** e **OR**, o operador **NOT** normalmente vem acompanhado de outros comandos do MySQL como **IN** ou **BETWEEN** que serão demosntrados em outras páginas.
 
