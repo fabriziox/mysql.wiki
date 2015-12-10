@@ -1,8 +1,8 @@
 [Home](https://github.com/fabriziox/mysql/wiki)
 
-DDL
+Tabelas
 * xxxxxxxxx
 * xxxxxxxxx
 
-MDL
+Dados
 * [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
