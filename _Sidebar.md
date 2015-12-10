@@ -1,4 +1,6 @@
-# SELECT
-
-Este é o comando mais utilizado no banco de dados, pois ele possibilita o resgate dos dados anteriormente inseridos em alguma tabela do banco.
-
+[Home](https://github.com/fabriziox/mysql/wiki)
+DDL
+* xxxxxxxxx
+* xxxxxxxxx
+MDL
+* [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
