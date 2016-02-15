@@ -5,7 +5,7 @@
  * DROP
 3. Tipos de consultas
  * [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
- * INSERT
+ * [INSERT](https://github.com/fabriziox/mysql/wiki/INSERT)
  * UPDATE
  * DELETE
  * INTERSECT
