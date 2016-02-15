@@ -1,6 +1,6 @@
 1. [Página inicial](https://github.com/fabriziox/mysql/wiki)
 2. Tabelas
- * CREATE
+ * [CREATE](https://github.com/fabriziox/mysql/wiki/CREATE)
  * ALTER
  * DROP
 3. Tipos de consultas
