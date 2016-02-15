@@ -7,7 +7,7 @@
  * [SELECT](https://github.com/fabriziox/mysql/wiki/SELECT)
  * [INSERT](https://github.com/fabriziox/mysql/wiki/INSERT)
  * [UPDATE](https://github.com/fabriziox/mysql/wiki/UPDATE)
- * DELETE
+ * [DELETE](https://github.com/fabriziox/mysql/wiki/DELETE)
  * INTERSECT
  * LIMIT
  * UNION
