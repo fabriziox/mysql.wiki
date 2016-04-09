@@ -13,7 +13,7 @@
  * UNION
  * UNION ALL
 4. Condições ou Restrições
- * AND
+ * [AND](https://github.com/fabriziox/mysql/wiki/AND)
  * BETWEEN
  * EXISTS
  * IN
