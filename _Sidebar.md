@@ -21,7 +21,7 @@
  * IS NULL
  * LIKE
  * NOT
- * OR
+ * [OR](https://github.com/fabriziox/mysql/wiki/OR)
  * WHERE
 5. Cláusulas
  * DISTINCT
