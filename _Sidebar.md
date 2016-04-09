@@ -31,7 +31,7 @@
 6. Junção de tabelas
  * JOIN
 7. Funções
- * AVG
+ * [AVG](https://github.com/fabriziox/mysql/wiki/AVG)
  * [COUNT](https://github.com/fabriziox/mysql/wiki/COUNT)
  * [MAX](https://github.com/fabriziox/mysql/wiki/MAX)
  * [MIN](https://github.com/fabriziox/mysql/wiki/MIN)
