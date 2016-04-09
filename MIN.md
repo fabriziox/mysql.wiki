@@ -36,3 +36,5 @@ FROM cadastro_pessoas;
 |MENOR_SALARIO|
 |:-------:|
 |1234.56|
+
+Se por acaso mais de um registro possuir o mesmo valor mínimo, ainda assim essa função retornará apenas um único valor.
