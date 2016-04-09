@@ -19,7 +19,7 @@
  * IN
  * IS NOT NULL
  * IS NULL
- * LIKE
+ * [LIKE](https://github.com/fabriziox/mysql/wiki/LIKE)
  * NOT
  * [OR](https://github.com/fabriziox/mysql/wiki/OR)
  * WHERE
