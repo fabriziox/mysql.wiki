@@ -22,7 +22,7 @@
  * [LIKE](https://github.com/fabriziox/mysql/wiki/LIKE)
  * NOT
  * [OR](https://github.com/fabriziox/mysql/wiki/OR)
- * WHERE
+ * [WHERE](https://github.com/fabriziox/mysql/wiki/WHERE)
 5. Cláusulas
  * DISTINCT
  * GROUP BY
