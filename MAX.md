@@ -35,4 +35,4 @@ FROM cadastro_pessoas;
 
 |MAIOR_SALARIO|
 |:-------:|
-|1234.56|
+|12341.55|
