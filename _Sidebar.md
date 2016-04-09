@@ -32,7 +32,7 @@
  * JOIN
 7. Funções
  * AVG
- * COUNT
+ * [COUNT](https://github.com/fabriziox/mysql/wiki/COUNT)
  * MAX
  * MIN
  * SUM
