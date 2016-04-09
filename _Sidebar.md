@@ -33,6 +33,6 @@
 7. Funções
  * AVG
  * [COUNT](https://github.com/fabriziox/mysql/wiki/COUNT)
- * MAX
+ * [MAX](https://github.com/fabriziox/mysql/wiki/MAX)
  * [MIN](https://github.com/fabriziox/mysql/wiki/MIN)
  * [SUM](https://github.com/fabriziox/mysql/wiki/SUM)
