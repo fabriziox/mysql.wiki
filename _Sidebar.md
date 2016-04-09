@@ -17,7 +17,7 @@
  * [BETWEEN](https://github.com/fabriziox/mysql/wiki/BETWEEN)
  * EXISTS
  * [IN](https://github.com/fabriziox/mysql/wiki/IN)
- * IS NOT NULL
+ * [IS NOT NULL](https://github.com/fabriziox/mysql/wiki/IS-NOT-NULL)
  * [IS NULL](https://github.com/fabriziox/mysql/wiki/IS-NULL)
  * [LIKE](https://github.com/fabriziox/mysql/wiki/LIKE)
  * NOT
