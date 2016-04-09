@@ -34,5 +34,5 @@
  * AVG
  * [COUNT](https://github.com/fabriziox/mysql/wiki/COUNT)
  * MAX
- * MIN
+ * [MIN](https://github.com/fabriziox/mysql/wiki/MIN)
  * [SUM](https://github.com/fabriziox/mysql/wiki/SUM)
