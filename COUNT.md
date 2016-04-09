@@ -21,7 +21,7 @@ FROM tabelas;
 | 4      |Zé Colmeia         |2000-04-05     |1259.66   |
 | 5      |Cinderela          |1977-06-06     |12341.55  |
 
-Pelo tamanho da tabela acima, é fácil observar que existem apenas 5 registros nessa tabela mas vamos imaginar que houvessem 12753 registros! Acredito que em uma breve olhada como você acabou e fazer a pouco, dificilmente você conseguiria contar a quantidade de registros de forma tão rápida assim não é!
+Pelo tamanho da tabela acima, é fácil observar que existem apenas 5 registros nessa tabela mas vamos imaginar que houvessem 12753 registros! Acredito que em uma breve olhada como você acabou de fazer a pouco, dificilmente você conseguiria contar a quantidade de registros de forma tão rápida assim não é!
 
 Para facilitar as coisas e deixa que o MySQL faça essa contagem pra você e de forma muito mais rápido, execute o comando abaixo.
 
