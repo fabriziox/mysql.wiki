@@ -20,7 +20,7 @@
  * [IS NOT NULL](https://github.com/fabriziox/mysql/wiki/IS-NOT-NULL)
  * [IS NULL](https://github.com/fabriziox/mysql/wiki/IS-NULL)
  * [LIKE](https://github.com/fabriziox/mysql/wiki/LIKE)
- * NOT
+ * [NOT](https://github.com/fabriziox/mysql/wiki/NOT)
  * [OR](https://github.com/fabriziox/mysql/wiki/OR)
  * [WHERE](https://github.com/fabriziox/mysql/wiki/WHERE)
 5. Cláusulas
