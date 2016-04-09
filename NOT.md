@@ -30,7 +30,7 @@ Vamos retornar todos os registros que **não** estejam contidos no grupo a segui
 ```sql
 SELECT codigo, nome, data_nascimeno, salario
 FROM cadastro_pessoas
-WHERE data_nascimento NOT IN('25-12-1991', '1999-06-13');
+WHERE data_nascimento NOT IN('1991-12-25', '1999-06-13');
 ```
 
 **Resultado:**
