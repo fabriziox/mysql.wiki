@@ -9,7 +9,7 @@
  * [UPDATE](https://github.com/fabriziox/mysql/wiki/UPDATE)
  * [DELETE](https://github.com/fabriziox/mysql/wiki/DELETE)
  * INTERSECT
- * LIMIT
+ * [LIMIT](https://github.com/fabriziox/mysql/wiki/LIMIT)
  * UNION
  * UNION ALL
 4. Condições ou Restrições
