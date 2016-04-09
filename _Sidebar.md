@@ -35,4 +35,4 @@
  * [COUNT](https://github.com/fabriziox/mysql/wiki/COUNT)
  * MAX
  * MIN
- * SUM
+ * [SUM](https://github.com/fabriziox/mysql/wiki/SUM)
